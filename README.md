@@ -1,5 +1,5 @@
 # نسخه‌های روال
 
-آخرین نسخه: **1.0.0** — [دریافت بستهٔ نصب](https://github.com/ch3fferson/ravaal-releases/raw/v1.0.0/ravaal.zip)
+آخرین نسخه: **1.1.0** — [دریافت بستهٔ نصب](https://github.com/ch3fferson/ravaal-releases/raw/v1.1.0/ravaal.zip)
 
 سرورهای روال این مخزن را می‌خوانند و خودشان را به‌روز می‌کنند. همهٔ فایل‌ها امضای دیجیتال دارند؛ فایل‌های پوشهٔ `licenses` رمزنگاری شده‌اند.
